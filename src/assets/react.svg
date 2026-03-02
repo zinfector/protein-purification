@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="95" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="2"/>
+
+  <rect x="92" y="68" width="16" height="22" fill="#10b981" rx="2"/>
+  
+  <rect x="92" y="93" width="16" height="22" fill="#6366f1" rx="2"/>
+  
+  <rect x="92" y="118" width="16" height="22" fill="#0ea5e9" rx="2"/>
+
+  <path d="M 80 40 L 120 40 L 120 55 L 110 65 L 110 143 L 103 150 L 103 162 L 97 162 L 97 150 L 90 143 L 90 65 L 80 55 Z" 
+        fill="none" 
+        stroke="#1e293b" 
+        stroke-width="4" 
+        stroke-linejoin="round" 
+        stroke-linecap="round"/>
+
+  <line x1="86" y1="48" x2="114" y2="48" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+
+  <rect x="94" y="70" width="3" height="68" fill="#ffffff" opacity="0.6" rx="1"/>
+
+  <path d="M 100 168 C 104 174 105 177 105 181 A 5 5 0 0 1 95 181 C 95 177 96 174 100 168 Z" fill="#0ea5e9"/>
+
+  <circle cx="98" cy="179" r="1.5" fill="#ffffff" opacity="0.9"/>
+</svg>
